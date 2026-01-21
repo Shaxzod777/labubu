@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./media.css">
+</head>
+
+<body>
+
+    <section class="promo">
+        <header class="header">
+            <img src="./img/logo.svg" alt="">
+            <button class="hamburger">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect y="7" width="40" height="5" rx="2.5" fill="white" />
+                    <rect y="17" width="40" height="5" rx="2.5" fill="white" />
+                    <rect y="27" width="40" height="5" rx="2.5" fill="white" />
+                </svg>
+
+            </button>
+            <nav class="menu">
+                <a href="#">Our coffee</a>
+                <a href="#">For your pleasure</a>
+            </nav>
+        </header>
+
+        <div class="text">
+            <h1>Everything You Love About Coffee</h1>
+            <img src="./img/beans-logo-white.svg" alt="">
+            <p>We makes every day full of energy and taste <br>
+                Want to try our beans?</p>
+            <button>More</button>
+        </div>
+
+    </section>
+
+    <section class="about-us">
+
+        <div class="about-text">
+            <h2>About Us</h2>
+            <img src="./img/beans-logo-black.svg" alt="">
+            <p>Extremity sweetness difficult behaviour he of. On disposal of as landlord horrible.
+                Afraid at highly months do things on at. Situation recommend objection do intention
+                so questions. As greatly removed calling pleased improve an. Last ask him cold feel
+                met spot shy want. Children me laughing we prospect answered followed. At it went
+                is song that held help face.</p>
+            <p>Now residence dashwoods she excellent you. Shade being under his bed her, Much
+                read on as draw. Blessing for ignorant exercise any yourself unpacked. Pleasant
+                horrible but confined day end marriage. Eagerness furniture set preserved far
+                recommend. Did even but nor are most gave hope. Secure active living depend son
+                repair day ladies now.</p>
+        </div>
+
+    </section>
+    
+    <section class="favorites">
+
+        <h2>Our best</h2>
+
+        <div class="favorites_grid">
+            <div class="favorites_elem">
+                <img src="./img/product-1.png" alt="">
+                <h3>Solimo Coffee Beans 2 kg</h3>
+                <p>10.73$</p>
+            </div>
+            <div class="favorites_elem">
+                <img src="./img/product-1.png" alt="">
+                <h3>Solimo Coffee Beans 2 kg</h3>
+                <p>10.73$</p>
+            </div>
+            <div class="favorites_elem">
+                <img src="./img/product-1.png" alt="">
+                <h3>Solimo Coffee Beans 2 kg</h3>
+                <p>10.73$</p>
+            </div>
+        </div>
+
+    </section>
+
+     <footer class="footer">
+         
+         <nav class="footer-menu">
+                <img src="./img/logo-black.svg" alt="">
+                <a href="#">Our coffee</a>
+                <a href="#">For your pleasure</a>
+            </nav>
+            <img class="footer-logo" src="./img/beans-logo-black.svg" alt="">
+        </footer>
+
+
+
+    <script>
+        let btnMenu = document.querySelector(".hamburger")
+        let menu = document.querySelector(".menu")
+
+        btnMenu.onclick = () => menu.classList.toggle("open")
+
+    </script>
+</body>
+
+</html>
